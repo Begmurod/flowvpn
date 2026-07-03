@@ -1,0 +1,12 @@
+# Источники бесплатных серверов — по одному URL на строку. # — комментарий.
+# Агрегатор сам пропускает недоступные источники, так что список можно
+# свободно дополнять и чистить. Свежие ссылки берите в README этих репозиториев.
+
+# Крупные авто-обновляемые агрегаторы (тысячи конфигов):
+https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt
+https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/Eternity.txt
+https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt
+
+# Дополнительные (могут менять путь — проверьте, если 0 конфигов):
+https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/super-sub.txt
+https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/main/V2Ray-Config-By-EbraSha.txt

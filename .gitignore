@@ -1,0 +1,14 @@
+# секреты — НИКОГДА не коммитить
+*.env
+!*.env.example
+app.env
+
+# окружение и кэши
+.venv/
+__pycache__/
+*.pyc
+*.log
+
+# данные приложения (SQLite, пул серверов)
+data/
+amvera_app/data/
